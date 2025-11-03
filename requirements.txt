@@ -1,11 +1,9 @@
 spacy==3.8.7
-# Install the spaCy English model on deploy
-https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
 transformers==4.44.2
 safetensors==0.4.3
-torch==2.4.0
+torch==2.9.0
 pdfminer.six==20231228
 streamlit==1.37.1
-scikit-learn==1.5.1
+scikit-learn==1.6.1
 gensim==4.4.0
 pandas==2.3.3
