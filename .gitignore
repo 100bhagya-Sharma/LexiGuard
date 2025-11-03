@@ -1,0 +1,20 @@
+# Virtual environments
+venv/
+.env/
+.venv/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+
+# Logs and checkpoints
+logs/
+results/
+results/**
+
+# Jupyter
+.ipynb_checkpoints/

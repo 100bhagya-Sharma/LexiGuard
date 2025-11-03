@@ -1,0 +1,40 @@
+0: Affiliate License-Licensee
+1: Affiliate License-Licensor
+2: Agreement Date
+3: Anti-Assignment
+4: Audit Rights
+5: Cap On Liability
+6: Change Of Control
+7: Competitive Restriction Exception
+8: Covenant Not To Sue
+9: Document Name
+10: Effective Date
+11: Exclusivity
+12: Expiration Date
+13: Governing Law
+14: Insurance
+15: Ip Ownership Assignment
+16: Irrevocable Or Perpetual License
+17: Joint Ip Ownership
+18: License Grant
+19: Liquidated Damages
+20: Minimum Commitment
+21: Most Favored Nation
+22: No-Solicit Of Customers
+23: No-Solicit Of Employees
+24: Non-Compete
+25: Non-Disparagement
+26: Non-Transferable License
+27: Notice Period To Terminate Renewal
+28: Parties
+29: Post-Termination Services
+30: Price Restrictions
+31: Renewal Term
+32: Revenue/Profit Sharing
+33: Rofr/Rofo/Rofn
+34: Source Code Escrow
+35: Termination For Convenience
+36: Uncapped Liability
+37: Unlimited/All-You-Can-Eat-License
+38: Volume Restriction
+39: Warranty Duration

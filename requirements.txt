@@ -1,0 +1,9 @@
+spacy==3.8.7
+transformers==4.44.2
+torch==2.4.0
+pdfminer.six==20250506
+streamlit==1.37.1
+scikit-learn==1.5.1
+gensim==4.4.0
+datasets==2.21.0
+pandas==2.3.3
